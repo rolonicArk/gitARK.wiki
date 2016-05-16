@@ -14,3 +14,6 @@ Implementation would be clojure in the server and clojurescript in the browser.
 The [jgit](https://git-scm.com/book/en/v2/Embedding-Git-in-your-Applications-JGit) library and/or 
 the [clj-jgit](https://github.com/clj-jgit/clj-jgit) library will be used to make commits and to
 perform commit queries.
+
+Looks helpful: [Git Internals](https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain)
+
